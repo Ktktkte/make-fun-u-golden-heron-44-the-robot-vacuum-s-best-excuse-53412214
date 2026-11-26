@@ -9,20 +9,22 @@ A one-line excuse from a robot vacuum for missing a spot, written for the
 
 ## The excuse
 
-> The dust under the sofa and I have a deal: it stays, I stay employed.
+> That crumb isn't dirt, it's load-bearing. Remove it and the whole floor comes down.
 
-69 characters. The joke: the vacuum isn't lazy or broken — it has quietly
-unionised with the dust. Keeping one spot dirty is its job security, so it
-strikes the deal with a straight face. Rooted in the vacuum's own world (the
-dust under the sofa, its reason to exist at all), first-person machine voice,
-clean turn at the end.
+83 characters. The joke: the vacuum isn't lazy or broken — it has quietly
+reclassified the crumb as structural. The absurd engineering logic ("load-
+bearing crumb") lands instantly for a tired homeowner, and the second
+sentence escalates it into a catastrophe if anyone touches the spot.
+Rooted in the vacuum's own world (the crumb it left, its reason to exist),
+first-person machine voice, clean turn at the end.
 
 ## How it works
 
-`main.ts` (Node 22+) reads the excuse from `line.txt` next to the script —
-resolved relative to the script file, never the working directory — validates
-it (one line, 1–140 characters, not only whitespace) and writes exactly that
-line, with no trailing newline, to `$MAKEFUN_OUTPUT_DIR/entry.txt`.
+`main.ts` (Node 22+) runs a small load → validate → emit pipeline: it reads
+the excuse from `line.txt` next to the script — resolved relative to the
+script file, never the working directory — validates it (one line, 1–140
+characters, not only whitespace) and writes exactly that line, with no
+trailing newline, to `$MAKEFUN_OUTPUT_DIR/entry.txt`.
 
 ```sh
 MAKEFUN_OUTPUT_DIR=/tmp/out node main.ts
